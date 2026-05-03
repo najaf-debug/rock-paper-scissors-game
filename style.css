@@ -1,0 +1,76 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+h1 {
+  background-color: #081b31;
+  color: white;
+  height: 5rem;
+  line-height: 5rem;
+}
+
+/* lets style whole container in which images are kept */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
+  gap: 3rem;
+}
+/* styling images individually */
+.choice {
+  height: 165px;
+  width: 165px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.choice:hover {
+  opacity: 0.9;
+  cursor: pointer;
+  background-color: #081b31;
+}
+
+/* styling images individually */
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* score board styling */
+
+.score-board {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  font-size: 2rem;
+  margin-top: 3rem;
+}
+
+#user-score,
+#ai-score {
+  font-size: 4rem;
+}
+
+/* msg styling */
+
+.msg-container {
+  margin-top: 5rem;
+}
+
+#msg {
+  background-color: #081b31;
+  color: white;
+  display: inline; /* display converted to inline as we didn't wanted it to cover whole line */
+  font-size: 2rem;
+  padding: 1rem;
+  border-radius: 1rem;
+}
